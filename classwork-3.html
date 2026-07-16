@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Work 3</title>
+</head>
+<body>
+    <script>
+        // =====================================================================
+// Part A - Theory Questions
+// =====================================================================
+
+// 1. What is a JavaScript Object?
+// Answer: A JavaScript object is a variable that can store multiple values 
+// in the form of key-value pairs. It represents a real-world entity with 
+// properties and behaviors.
+
+// 2. What is the difference between a Property and a Value?
+// Answer: A property (or key) is the name assigned to a characteristic of 
+// the object (like 'color'), while the value is the actual data assigned 
+// to that characteristic (like 'Red').
+
+// 3. Fill in the blanks.
+// Objects store data in [key-value] pairs.
+// Objects are enclosed using [curly] brackets.
+// Dot notation uses [a period .] to access properties.
+// Bracket notation uses [square brackets [] and strings] to access properties.
+// A function inside an object is called a [method].
+
+
+// =====================================================================
+// Part B - Creating Objects
+// =====================================================================
+
+console.log("=== PART B: CREATING OBJECTS ===");
+
+// Activity 1: Student Object
+let studentInfo = {
+    name: "John",
+    age: 22,
+    course: "Full Stack Development",
+    city: "Jaffna"
+};
+console.log("Student Object:", studentInfo);
+
+// Activity 2: Car Object
+let car = {
+    brand: "Toyota",
+    model: "Corolla",
+    year: 2020,
+    color: "White",
+    price: 8500000
+};
+console.log("Car Object:", car);
+
+// Favorite Mobile Phone Object
+let myPhone = {
+    brand: "Apple",
+    model: "iPhone 15",
+    ram: "6GB",
+    storage: "128GB",
+    camera: "48MP",
+    price: 250000
+};
+console.log("Phone Object:", myPhone);
+
+
+// =====================================================================
+// Part C - Accessing Object Properties
+// =====================================================================
+
+console.log("\n=== PART C: ACCESSING OBJECT PROPERTIES ===");
+
+let employee = {
+    name: "Janu",
+    age: 30,
+    department: "IT",
+    salary: 85000
+};
+
+// 1. Print the employee's name.
+console.log("Employee Name:", employee.name);
+
+// 2. Print the department.
+console.log("Department:", employee.department);
+
+// 3. Print the salary using bracket notation.
+console.log("Salary:", employee["salary"]);
+
+
+// =====================================================================
+// Part D - Updating Objects
+// =====================================================================
+
+console.log("\n=== PART D: UPDATING OBJECTS ===");
+
+let book = {
+    title: "JavaScript",
+    author: "John",
+    price: 3500
+};
+
+// 1. Change the price to 4000.
+book.price = 4000;
+
+// 2. Change the author.
+book.author = "David";
+
+// 3. Print the updated object.
+console.log("Updated Book Object:", book);
+
+
+// =====================================================================
+// Part E - Adding New Properties
+// =====================================================================
+
+console.log("\n=== PART E: ADDING NEW PROPERTIES ===");
+
+let laptop = {
+    brand: "Dell",
+    ram: "8GB"
+};
+
+// Add properties using dot notation
+laptop.storage = "512GB SSD";
+laptop.processor = "Intel i5";
+laptop.price = 150000;
+
+console.log("Updated Laptop Object:", laptop);
+
+
+// =====================================================================
+// Part F - Deleting Properties
+// =====================================================================
+
+console.log("\n=== PART F: DELETING PROPERTIES ===");
+
+let phone = {
+    brand: "Samsung",
+    color: "Black",
+    storage: "256GB"
+};
+
+// Delete the color property
+delete phone.color;
+
+console.log("Phone Object after delete:", phone);
+
+
+// =====================================================================
+// Part G - Arrays of Objects
+// =====================================================================
+
+console.log("\n=== PART G: ARRAYS OF OBJECTS ===");
+
+// Create an array containing three students
+let studentsArray = [
+    { name: "Kamal", age: 20, course: "Web Design" },
+    { name: "Nimal", age: 23, course: "Data Science" },
+    { name: "Sita", age: 21, course: "Cyber Security" }
+];
+
+// Print First student's name
+console.log("First student name:", studentsArray[0].name);
+
+// Print Third student's course
+console.log("Third student course:", studentsArray[2].course);
+
+
+// =====================================================================
+// Part H - Object Built-in Methods
+// =====================================================================
+
+console.log("\n=== PART H: OBJECT BUILT-IN METHODS ===");
+
+let targetStudent = {
+    name: "John",
+    age: 20,
+    course: "Full Stack"
+};
+
+// 1. Print all keys
+console.log("Keys:", Object.keys(targetStudent));
+
+// 2. Print all values
+console.log("Values:", Object.values(targetStudent));
+
+// 3. Print all entries
+console.log("Entries:", Object.entries(targetStudent));
+
+
+// =====================================================================
+// Part I - Nested Object
+// =====================================================================
+
+console.log("\n=== PART I: NESTED OBJECT ===");
+
+// Create a student object with nested address
+let complexStudent = {
+    name: "John",
+    age: 21,
+    address: {
+        city: "Jaffna",
+        district: "Jaffna",
+        country: "Sri Lanka"
+    }
+};
+
+// Print requested properties
+console.log("Student Name:", complexStudent.name);
+console.log("City:", complexStudent.address.city);
+console.log("Country:", complexStudent.address.country);
+    </script>
+</body>
+</html>
