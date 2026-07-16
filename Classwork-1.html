@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head></head>
+<body>
+<script>echo "# Javascript-worksheets" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Anirology/Javascript-worksheets.git
+// ==========================================
+// Student Name: Aniruththen
+// JavaScript Basics Assignment
+// ==========================================
+
+// --- QUESTION 1: Count "and" in the sentence ---
+const sentence = "There is a commonly stated “rule” of grammar that beginning a sentence with and, or any other conjunction, is a mistake. But this is just not true. This supposed “rule” has no basis in actual writing, and even formal writing features plenty of sentences that start with and and other conjunctions. And we think that is really cool.";
+
+// We split the string by spaces and clean up punctuation to count exact matches of "and"
+const words = sentence.toLowerCase().replace(/[.,“”]/g, "").split(" ");
+let andCount = 0;
+
+for (let i = 0; i < words.length; i++) {
+    if (words[i] === "and") {
+        andCount++;
+    }
+}
+console.log("Q1 Output -> Count of 'and': " + andCount);
+
+
+// --- QUESTION 2: Date Object Activities ---
+const now = new Date();
+
+const yearNow = now.getFullYear();
+const monthNow = now.getMonth() + 1; // Adding 1 because January starts at 0
+const dateToday = now.getDate();
+const dayOfWeekNow = now.getDay();
+
+console.log("Q2 Output -> Year: " + yearNow);
+console.log("Q2 Output -> Month: " + monthNow);
+console.log("Q2 Output -> Date: " + dateToday);
+console.log("Q2 Output -> Day: " + dayOfWeekNow);
+
+
+// --- QUESTION 3: Slope calculation ---
+const x1 = 2, y1 = 2;
+const x2 = 6, y2 = 10;
+const slope = (y2 - y1) / (x2 - x1);
+
+console.log("Q3 Output -> Slope: " + slope);
+
+
+// --- QUESTION 4: Weekly Earning Prompt ---
+// Note: This needs to run in a browser environment to use prompt()
+let hours = parseFloat(prompt("Enter hours:"));
+let rate = parseFloat(prompt("Enter rate per hour:"));
+let weeklyEarning = hours * rate;
+
+console.log("Q4 Output -> Your weekly earning is " + weeklyEarning);
+
+
+// --- QUESTION 5: Area of a Triangle (sides 5, 6, 7) ---
+const a = 5;
+const b = 6;
+const c = 7;
+
+const s = (a + b + c) / 2; // Semi-perimeter
+const area = Math.sqrt(s * (s - a) * (s - b) * (s - c)); // Heron's Formula
+
+console.log("Q5 Output -> Area of the triangle: " + area);
+
+
+// --- QUESTION 6: Temperature Conversion ---
+function convertCelsiusToFahrenheit(c) {
+    return (c * 9/5) + 32;
+}
+
+function convertFahrenheitToCelsius(f) {
+    return (f - 32) * 5/9;
+}
+
+console.log("Q6 Output -> 60°C is " + convertCelsiusToFahrenheit(60) + "°F");
+console.log("Q6 Output -> 45°F is " + convertFahrenheitToCelsius(45) + "°C");
+
+
+// --- QUESTION 7: Get Loading Page URL ---
+// Note: This must run in a browser environment
+const currentUrl = window.location.href;
+
+console.log("Q7 Output -> Website URL: " + currentUrl);
+
+
+// --- QUESTION 8: Get File Extension ---
+var name = "script.js";
+var parts = name.split(".");
+var extension = parts[parts.length - 1];
+
+console.log("Q8 Output -> Extension: " + extension);
+
+
+// --- QUESTION 9: Count Vowels in "EDUCATION IS IMPORTANT" ---
+const text = "EDUCATION IS IMPORTANT";
+let vowelCount = 0;
+const vowels = "aeiouAEIOU";
+
+for (let i = 0; i < text.length; i++) {
+    if (vowels.indexOf(text[i]) !== -1) {
+        vowelCount++;
+    }
+}
+console.log("Q9 Output -> Vowel Count: " + vowelCount);
+
+
+// --- QUESTION 10: Check Multiples of 3 or 7 ---
+function checkMultiple(num) {
+    if (num > 0) {
+        return (num % 3 === 0 || num % 7 === 0);
+    }
+    return false;
+}
+
+console.log("Q10 Output -> Is 21 multiple of 3 or 7?: " + checkMultiple(21));
+console.log("Q10 Output -> Is 10 multiple of 3 or 7?: " + checkMultiple(10));
+</script>
+</body>
+</html>
