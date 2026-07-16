@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Array Applications</title>
+</head>
+<body>
+    <h1>JavaScript Array Applications</h1>
+    <p>Open the browser console (F12) to see the results of the applications.</p>
+
+    <script>
+        // =====================================================================
+        // Application 1 - Shopping Cart
+        // =====================================================================
+        console.log("=== APPLICATION 1: SHOPPING CART ===");
+        
+        let cart = ["Laptop", "Mouse", "Keyboard"];
+
+        // 1. Display all products
+        console.log("All products:", cart);
+
+        // 2. Add Monitor
+        cart.push("Monitor");
+
+        // 3. Add USB Drive
+        cart.push("USB Drive");
+
+        // 4. Remove the last product (Removes "USB Drive")
+        cart.pop();
+
+        // 5. Replace Mouse with Wireless Mouse (Mouse is at index 1)
+        cart.splice(1, 1, "Wireless Mouse");
+
+        // 6. Check if Laptop exists
+        console.log("Does Laptop exist?:", cart.includes("Laptop"));
+
+        // 7. Find the index of Keyboard
+        console.log("Index of Keyboard:", cart.indexOf("Keyboard"));
+
+        // 8. Display the total number of products
+        console.log("Total number of products:", cart.length);
+
+        // 9. Join all product names using commas
+        console.log("Products joined by commas:", cart.join(", "));
+
+        // 10. Reverse the cart
+        cart.reverse();
+        console.log("Reversed cart:", cart);
+
+
+        // =====================================================================
+        // Application 2 - Netflix Movie List
+        // =====================================================================
+        console.log("\n=== APPLICATION 2: NETFLIX MOVIE LIST ===");
+        
+        let movies = ["Avatar", "Batman", "Frozen", "Inception", "Titanic"];
+
+        // 1. Display the first movie
+        console.log("First movie:", movies[0]);
+
+        // 2. Display the third movie
+        console.log("Third movie:", movies[2]);
+
+        // 3. Sort the movie names alphabetically
+        movies.sort();
+        console.log("Sorted movies:", movies);
+
+        // 4. Reverse the movie list
+        movies.reverse();
+        console.log("Reversed movies:", movies);
+
+        // 5. Find the first movie that starts with 'A'
+        let startsWithA = movies.find(movie => movie.startsWith("A"));
+        console.log("First movie starting with A:", startsWithA);
+
+        // 6. Find the first movie that ends with 'n'
+        let endsWithN = movies.find(movie => movie.endsWith("n"));
+        console.log("First movie ending with n:", endsWithN);
+
+        // 7. Check whether Titanic exists
+        console.log("Does Titanic exist?:", movies.includes("Titanic"));
+
+        // 8. Create a new array containing the first three movies
+        // (Note: Since we sorted and reversed, this takes the first 3 of the current state)
+        let firstThreeMovies = movies.slice(0, 3);
+        console.log("First three movies:", firstThreeMovies);
+
+
+        // =====================================================================
+        // Application 3 - Restaurant Menu
+        // =====================================================================
+        console.log("\n=== APPLICATION 3: RESTAURANT MENU ===");
+        
+        let menu = ["Burger", "Pizza", "Pasta", "Sandwich"];
+
+        // 1. Add Fried Rice
+        menu.push("Fried Rice");
+
+        // 2. Remove Pizza (Pizza is at index 1)
+        menu.splice(1, 1);
+
+        // 3. Replace Burger with Chicken Burger (Burger is now at index 0)
+        menu.splice(0, 1, "Chicken Burger");
+
+        // 4. Sort the menu
+        menu.sort();
+        console.log("Sorted menu:", menu);
+
+        // 5. Reverse the menu
+        menu.reverse();
+        console.log("Reversed menu:", menu);
+
+        // 6. Display the total number of food items
+        console.log("Total number of food items:", menu.length);
+
+    </script>
+</body>
+</html>
