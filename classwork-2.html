@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Arrays Assignment</title>
+</head>
+<body>
+    <h1>JavaScript Arrays Assignment</h1>
+    <p>Open the browser console (F12) to see the output of the tasks.</p>
+
+    <script>
+        // =====================================================================
+        // Part 1 - Creating Arrays
+        // =====================================================================
+        
+        // Task 1
+        let fruits = ["Apple", "Banana", "Mango", "Orange"];
+        console.log("--- Task 1 ---");
+        console.log(fruits);
+
+        // Task 2
+        let studentNames = ["Aniruththen", "John", "Sara", "David", "Alex"];
+        let marksArray = [85, 90, 78, 92, 64];
+        let cities = ["Colombo", "Jaffna", "Kandy", "Galle", "Negombo"];
+        
+        console.log("--- Task 2 ---");
+        console.log(studentNames);
+        console.log(marksArray);
+        console.log(cities);
+
+
+        // =====================================================================
+        // Part 2 - Accessing Elements
+        // =====================================================================
+        let animals = ["Dog", "Cat", "Rabbit", "Lion", "Tiger"];
+        
+        // Task 3
+        console.log("--- Task 3 ---");
+        console.log("First animal:", animals[0]);
+        console.log("Third animal:", animals[2]);
+        console.log("Last animal:", animals[animals.length - 1]);
+
+
+        // =====================================================================
+        // Part 3 - Updating Elements
+        // =====================================================================
+        let colors = ["Red", "Blue", "Green", "Yellow"];
+        
+        // Task 4
+        colors[1] = "Purple"; // Blue is at index 1
+        colors[3] = "Black";  // Yellow is at index 3
+        
+        console.log("--- Task 4 ---");
+        console.log(colors);
+
+
+        // =====================================================================
+        // Part 4 - Array Length
+        // =====================================================================
+        let students = ["Kamal", "Nimal", "Sunil", "Ruwan", "Piyal", "Saman"];
+        
+        // Task 5
+        console.log("--- Task 5 ---");
+        console.log("Total number of students:", students.length);
+        console.log("First student:", students[0]);
+        console.log("Last student:", students[students.length - 1]);
+
+
+        // =====================================================================
+        // Part 5 - Adding Elements
+        // =====================================================================
+        let cart = ["Laptop", "Mouse"];
+        
+        // Task 6
+        console.log("--- Task 6 ---");
+        cart.push("Keyboard");
+        console.log(cart);
+        
+        cart.push("Monitor");
+        console.log(cart);
+        
+        cart.push("USB");
+        console.log(cart);
+
+
+        // =====================================================================
+        // Part 6 - Removing Elements
+        // =====================================================================
+        let foods = ["Rice", "Pizza", "Burger", "Pasta", "Ice Cream"];
+        
+        // Task 7
+        console.log("--- Task 7 ---");
+        foods.pop(); // Removes "Ice Cream"
+        foods.pop(); // Removes "Pasta"
+        console.log(foods);
+
+
+        // =====================================================================
+        // Part 7 - push() and pop()
+        // =====================================================================
+        let playlist = [];
+        
+        // Task 8
+        playlist.push("Song 1");
+        playlist.push("Song 2");
+        playlist.push("Song 3");
+        playlist.push("Song 4");
+        playlist.push("Song 5");
+        
+        playlist.pop(); // Removes the last song ("Song 5")
+        
+        console.log("--- Task 8 ---");
+        console.log(playlist);
+
+
+        // =====================================================================
+        // Part 8 - shift() and unshift()
+        // =====================================================================
+        let queue = ["John", "Sara", "David"];
+        
+        // Task 9
+        queue.unshift("Alex"); // Adds to the beginning
+        queue.shift();         // Removes the first person ("Alex")
+        
+        console.log("--- Task 9 ---");
+        console.log(queue);
+
+
+        // =====================================================================
+        // Part 9 - includes()
+        // =====================================================================
+        let subjects = ["Maths", "Science", "ICT", "English"];
+        
+        // Task 10
+        console.log("--- Task 10 ---");
+        console.log("Does ICT exist?:", subjects.includes("ICT"));
+        console.log("Does History exist?:", subjects.includes("History"));
+        console.log("Does English exist?:", subjects.includes("English"));
+
+
+        // =====================================================================
+        // Part 10 - indexOf()
+        // =====================================================================
+        let countries = ["Sri Lanka", "India", "Japan", "Australia"];
+        
+        // Task 11
+        console.log("--- Task 11 ---");
+        console.log("Index of Japan:", countries.indexOf("Japan"));
+        console.log("Index of India:", countries.indexOf("India"));
+        console.log("Index of Nepal:", countries.indexOf("Nepal")); // Will return -1 because it's not found
+
+
+        // =====================================================================
+        // Part 11 - join()
+        // =====================================================================
+        let words = ["Welcome", "to", "JavaScript"];
+        
+        // Task 12
+        console.log("--- Task 12 ---");
+        console.log("Joined with Space:", words.join(" "));
+        console.log("Joined with Hyphen:", words.join("-"));
+        console.log("Joined with Comma:", words.join(","));
+
+
+        // =====================================================================
+        // Part 12 - reverse()
+        // =====================================================================
+        let numbers = [10, 20, 30, 40, 50];
+        
+        // Task 13
+        console.log("--- Task 13 ---");
+        console.log("Original array:", numbers);
+        
+        // Note: reverse() mutates the original array
+        let reversedArray = numbers.reverse();
+        console.log("Reversed array:", reversedArray);
+
+
+        // =====================================================================
+        // Part 13 - sort()
+        // =====================================================================
+        let names = ["John", "Alex", "Mary", "Sara"];
+        names.sort();
+        
+        let marks = [75, 90, 65, 100, 45];
+        marks.sort();
+        
+        console.log("--- Task 14 ---");
+        console.log("Sorted Names:", names);
+        console.log("Sorted Marks:", marks);
+        
+        // Student Explanation:
+        console.log("Why is the output unexpected?");
+        console.log("Answer: JavaScript's default sort() treats elements as strings, not numbers. It compares character codes, so '100' comes before '45' because '1' is smaller than '4'.");
+
+
+        // =====================================================================
+        // Part 14 - slice()
+        // =====================================================================
+        let months = ["January", "February", "March", "April", "May", "June"];
+        
+        // Task 15
+        let firstThreeMonths = months.slice(0, 3);
+        let lastThreeMonths = months.slice(3, 6);
+        let middleTwoMonths = months.slice(2, 4);
+        
+        console.log("--- Task 15 ---");
+        console.log("First three months:", firstThreeMonths);
+        console.log("Last three months:", lastThreeMonths);
+        console.log("Middle two months:", middleTwoMonths);
+
+
+        // =====================================================================
+        // Part 15 - splice()
+        // =====================================================================
+        let fruitsPart15 = ["Apple", "Banana", "Orange", "Mango"];
+        
+        console.log("--- Task 16 ---");
+        
+        // 1. Remove Banana and add grapes in its place
+        fruitsPart15.splice(1, 1, "Grapes");
+        console.log("After replacing Banana with Grapes:", fruitsPart15);
+        
+        // 2. Insert Pineapple at the beginning
+        fruitsPart15.splice(0, 0, "Pineapple");
+        console.log("After inserting Pineapple at start:", fruitsPart15);
+
+
+        // =====================================================================
+        // Part 16 - concat()
+        // =====================================================================
+        let frontend = ["HTML", "CSS", "JavaScript"];
+        let backend = ["Node.js", "Express"];
+        
+        // Task 17
+        let fullStack = frontend.concat(backend);
+        
+        console.log("--- Task 17 ---");
+        console.log("Combined Array:", fullStack);
+
+    </script>
+</body>
+</html>
